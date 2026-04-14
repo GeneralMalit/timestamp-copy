@@ -1,0 +1,21 @@
+node_modules/
+dist/
+build/
+.turbo/
+.vite/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Tauri build artifacts
+target/
+artifacts/
+AGENTS.md
